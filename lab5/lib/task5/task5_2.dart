@@ -1,5 +1,5 @@
 // Task 5.2 - Slide from the right
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 void main() => runApp(app);
 

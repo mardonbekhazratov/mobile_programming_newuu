@@ -1,5 +1,5 @@
 // Task 2.5 - Log out: go to /login and clear the whole stack
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 class AppRoutes {
   static const login = '/login';

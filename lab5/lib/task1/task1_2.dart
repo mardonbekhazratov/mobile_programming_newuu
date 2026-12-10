@@ -1,5 +1,5 @@
 // Task 1.2 - Three-screen chain: A -> B -> C, and C goes back to B
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 void main() => runApp(app);
 

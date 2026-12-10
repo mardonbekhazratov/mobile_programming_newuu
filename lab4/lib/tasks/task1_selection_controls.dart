@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// Task 1: Selection Controls (Checkbox & Switch)
 ///

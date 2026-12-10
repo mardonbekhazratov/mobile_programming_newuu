@@ -1,5 +1,5 @@
 // Task 4.3 - User profile: /profile gets a User object as its argument
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 class User {
   final String name;

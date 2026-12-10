@@ -1,5 +1,5 @@
 // Task 3.1 - Product list to product details (solved example)
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 class Product {
   final String name;

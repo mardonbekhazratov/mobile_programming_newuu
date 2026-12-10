@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// A centred icon and text, with an optional Retry button.
 class MessageView extends StatelessWidget {

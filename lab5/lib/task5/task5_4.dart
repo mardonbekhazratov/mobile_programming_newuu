@@ -1,5 +1,5 @@
 // Task 5.4 - Scale and fade together: grows from 80% to 100% while fading in
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 void main() => runApp(app);
 

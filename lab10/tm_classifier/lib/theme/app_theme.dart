@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// The only file that knows colours, text sizes, radii and spacing.
 /// Screens read everything through `Theme.of(context)` (and

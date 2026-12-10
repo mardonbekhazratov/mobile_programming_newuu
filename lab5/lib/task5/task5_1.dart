@@ -1,5 +1,5 @@
 // Task 5.1 - Fade transition (solved example)
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 void main() => runApp(app);
 

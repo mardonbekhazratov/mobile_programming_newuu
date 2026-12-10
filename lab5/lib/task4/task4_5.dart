@@ -1,5 +1,5 @@
 // Task 4.5 - Result from a named route: /rate returns a rating from 1 to 5
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 void main() => runApp(app);
 

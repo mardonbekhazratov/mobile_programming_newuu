@@ -1,5 +1,5 @@
 // Task 6.3 - Passing an object with extra
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:go_router/go_router.dart';
 
 // Product, the product list and ProductScreen from Category 3.

@@ -1,5 +1,5 @@
 // Task 6.1 - First router: go, push and pop (solved example)
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:go_router/go_router.dart';
 
 GoRouter createRouter() => GoRouter(

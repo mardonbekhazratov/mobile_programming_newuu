@@ -1,5 +1,5 @@
 // Task 3.3 - Contact card: the whole Contact object is passed, not three strings
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 class Contact {
   final String name;

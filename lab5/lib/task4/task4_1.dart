@@ -1,5 +1,5 @@
 // Task 4.1 - ScreenArguments class (solved example)
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 class ScreenArguments {
   final String title;

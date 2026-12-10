@@ -1,5 +1,5 @@
 // Menu with all tasks, so every task can be tested in one run.
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 import 'task1/task1_1.dart' as task1_1;
 import 'task1/task1_2.dart' as task1_2;

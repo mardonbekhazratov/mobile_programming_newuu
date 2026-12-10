@@ -1,5 +1,5 @@
 // Task 4.2 - Send a number: /square gets a plain int as its argument
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 void main() => runApp(app);
 
